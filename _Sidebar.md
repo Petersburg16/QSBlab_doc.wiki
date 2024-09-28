@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Introduction]([QSBlab 服务器配置文档])
+- [Introduction](QSBlab服务器配置文档)
 - Setup
   - [Installation](Setup/Installation)
   - [Configuration](Setup/Configuration)
