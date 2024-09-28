@@ -1,4 +1,4 @@
-- [欢迎页](Home)
+- [欢迎页](QSBlab)
 - [介绍](QSBlab服务器配置文档)
 - Setup
   - [Installation](Setup/Installation)
