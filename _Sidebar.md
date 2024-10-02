@@ -1,8 +1,0 @@
-- [欢迎页](Home)
-- [介绍](QSBlab服务器配置文档)
-- Setup
-  - [Installation](Setup/Installation)
-  - [Configuration](Setup/Configuration)
-- Usage
-  - [Basic Features](Usage/Basic-Features)
-  - [Advanced Features](Usage/Advanced-Features)
